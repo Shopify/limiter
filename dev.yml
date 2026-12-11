@@ -2,6 +2,8 @@
 
 name: limiter
 
+dev.edition: 2024
+
 up:
   - ruby
   - bundler
