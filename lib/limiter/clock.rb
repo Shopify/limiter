@@ -8,6 +8,7 @@ module Limiter
     include Singleton
 
     extend SingleForwardable
+
     def_single_delegators :instance, :sleep, :time
 
     def sleep(interval)
