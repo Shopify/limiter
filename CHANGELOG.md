@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Unreleased
+
+- drop support for Ruby 3.2 (now requires Ruby >= 3.3); test on Ruby 4.0 and develop on Ruby 4.0
+
 ## v2.3.1
 
 - balanced mode now keeps calls `interval / size` apart after the queue has been idle; previously an idle interval let `size` calls through at once and the queue kept bursting until reset (#61)
